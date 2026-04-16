@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <script src="./bootstrap/js/bootstrap.min.js"></script>
+</head>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="Fooldal.html">Diáknyilvántartó</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link" href="Fooldal.html">Kezdőlap</a>
+          <a class="nav-link" href="Lista.html">Diákok listája</a>
+          <a class="nav-link" href="Uj.html">Új Diák</a>
+          <a class="nav-link" href="Mod.html">Módosítás</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+<body>
+    <h2>Új diák felvétele</h2>
+    <p>1. feladat: reszponzív űrlap + DEMO mentés (adatbázis nélkül)</p>
+    <form class="row g-3">
+        <div class="col-8">
+            <label for="Nev" class="form-label">Név</label>
+            <input type="text" class="form-control" id="Nev" placeholder="Pl. Kovács Anna">
+          </div>
+        <div class="col-md-6">
+          <label for="birth" class="form-label">Születési év</label>
+          <input type="email" class="form-control" id="birth">
+        </div>
+        <div class="col-md-6">
+          <label for="osztaly" class="form-label">Osztály</label>
+          <select id="osztaly" class="form-select">
+            <option selected>Válasszon osztályt</option>    
+            <option>...</option>
+          </select>
+        </div>
+        <div class="col-8">
+          <label for="telepul" class="form-label">Település</label>
+          <select id="telepul" class="form-select">
+            <option selected>Válasszon települést...</option>
+            <option>...</option>
+          </select>
+        </div>
+        <div class="col-8">
+            <label for="fenykep" class="form-label">Feénykép linkje</label>
+            <input type="file" class="form-control" id="fenykep" placeholder="fénykép">
+          </div>
+        <div class="col-8">
+          <button type="submit" class="btn btn-primary">Mentés</button>
+        </div>
+      </form>
+</body>
+</html>
